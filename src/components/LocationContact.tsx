@@ -1,5 +1,5 @@
 import { MapPin, Phone, Clock, MessageSquare, Compass } from 'lucide-react';
-import { INSTITUTIONAL_INFO } from '../data';
+import { INSTITUTIONAL_INFO, HERO_IMAGE } from '../data';
 
 export default function LocationContact() {
   const { name, address, neighborhood, city, state, zip, phone, whatsappLink, openingHours, mapsUrl } = INSTITUTIONAL_INFO;
@@ -9,7 +9,7 @@ export default function LocationContact() {
     "@context": "https://schema.org",
     "@type": "CandyStore",
     "name": name,
-    "image": "https://ais-dev-rn5c2lq7vrl5x5afnn3led-265436304754.us-east1.run.app/src/assets/images/edinho_doces_hero_1781526226456.jpg",
+    "image": HERO_IMAGE,
     "@id": "https://wa.me/5515991733957#localbusiness",
     "url": "https://wa.me/5515991733957",
     "telephone": "+55-15-99173-3957",

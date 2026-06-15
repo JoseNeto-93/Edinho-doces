@@ -3,6 +3,9 @@ import faixadaImg from './fotos/faixada.png';
 import prateleiraImg from './fotos/prateleira.png';
 import corredorImg from './fotos/corredor.png';
 import estoqueImg from './fotos/estoque.png';
+import chocolatesImg from './assets/images/chocolates_category_1781526244946.jpg';
+import candiesImg from './assets/images/candies_category_1781526258961.jpg';
+import partyPackImg from './assets/images/party_packaging_1781526273381.jpg';
 
 // Let's reference our custom generated images and high quality public stock assets
 export const HERO_IMAGE = faixadaImg;
@@ -13,7 +16,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Chocolates',
     icon: 'Cake',
     color: 'from-amber-800 to-amber-950',
-    image: '/src/assets/images/chocolates_category_1781526244946.jpg',
+    image: chocolatesImg,
     description: 'Chocolates finos, barras, bombons, trufas e chocolates forneáveis para receitas culinárias das melhores marcas.'
   },
   {
@@ -21,7 +24,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Balas & Gomas',
     icon: 'Candy',
     color: 'from-red-500 to-pink-600',
-    image: '/src/assets/images/candies_category_1781526258961.jpg',
+    image: candiesImg,
     description: 'Balas mastigáveis, duras, chicletes, guloseimas de gelatinas, marshmallows e pirulitos que fazem a alegria!'
   },
   {
@@ -37,7 +40,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Artigos para Festa',
     icon: 'PartyPopper',
     color: 'from-purple-600 to-indigo-700',
-    image: '/src/assets/images/party_packaging_1781526273381.jpg',
+    image: partyPackImg,
     description: 'Bexigas, balões metalizados, velas temáticas, descartáveis coloridos, painéis e enfeites de mesa para aniversários.'
   },
   {
@@ -120,7 +123,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Artigos Festivos para Aniversário',
     category: 'party',
     categoryLabel: 'Artigos de Festa',
-    image: '/src/assets/images/party_packaging_1781526273381.jpg',
+    image: partyPackImg,
     description: 'Variedade incrível de bexigas especiais, balões cromados, velas cintilantes e adereços temáticos para deixar seu evento mágico.'
   },
   {

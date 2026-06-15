@@ -1,9 +1,9 @@
 import { motion } from 'motion/react';
 import { ArrowRight, MessageCircle, Sparkles } from 'lucide-react';
-import { INSTITUTIONAL_INFO } from '../data';
+import { INSTITUTIONAL_INFO, HERO_IMAGE } from '../data';
 
 export default function Hero() {
-  const heroImage = '/src/assets/images/edinho_doces_hero_1781526226456.jpg';
+  const heroImage = HERO_IMAGE;
 
   return (
     <section 
