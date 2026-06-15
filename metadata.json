@@ -1,0 +1,6 @@
+{
+  "name": "Edinho Doces",
+  "description": "Landing Page oficial da Edinho Doces em Itapetininga-SP. Variedade premium de doces, chocolates, de artigos para festas e embalagens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
